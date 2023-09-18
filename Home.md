@@ -1,4 +1,4 @@
-# Welcome to the Faultycat wiki!
+# Welcome to the Faulty Cat wiki!
 
 <a href="https://github.com/ElectronicCats/faultycat/wiki">
  <p align="center">
