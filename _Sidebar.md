@@ -4,7 +4,7 @@
 
 * [**Home**](https://github.com/ElectronicCats/faultycat/wiki)
 
-* [**How Michi works?**](https://github.com/ElectronicCats/faultycat/wiki/1.-How-Faultycat-works%3F)
+* [**How Faultycat works?**](https://github.com/ElectronicCats/faultycat/wiki/1.-How-Faultycat-works%3F)
   * [What is EMFI?](https://github.com/ElectronicCats/faultycat/wiki/1.-How-Faultycat-works%3F#what-is-emfi)
   * [How EMFI works?](https://github.com/ElectronicCats/faultycat/wiki/1.-How-Faultycat-works%3F#how-emfi-works)
 
@@ -19,7 +19,7 @@
   * [High Voltage Isolation](https://github.com/ElectronicCats/faultycat/wiki/2.-Understanding-Faulty-Cat#high-voltage-isolation)
 
 * [**First Steps**](https://github.com/ElectronicCats/faultycat/wiki/3.-First-Steps-with-Faulty-Cat)
-  * [Faulty Cat serial interface](hhttps://github.com/ElectronicCats/faultycat/wiki/3.-First-Steps-with-Faulty-Cat#faulty-cat-serial-interface)
+  * [Faulty Cat serial interface](https://github.com/ElectronicCats/faultycat/wiki/3.-First-Steps-with-Faulty-Cat#faulty-cat-serial-interface)
   * [Bootloader Mode](https://github.com/ElectronicCats/faultycat/wiki/3.-First-Steps-with-Faulty-Cat#bootloader-mode)
 
 * [**Examples**](https://github.com/ElectronicCats/faultycat/wiki/4.-Example)
