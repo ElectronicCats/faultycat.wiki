@@ -24,3 +24,7 @@
 
 * [**Examples**](https://github.com/ElectronicCats/faultycat/wiki/4.-Example)
   * [Test FaultyCat's functionality.](https://github.com/ElectronicCats/faultycat/wiki/4.-Example#test-faultycats-functionality)
+
+* [**FAQs**](https://github.com/ElectronicCats/faultycat/wiki/5.-FAQs)
+  * [How can I power FaultyCat?](https://github.com/ElectronicCats/faultycat/wiki/5.-FAQs#how-can-i-power-faultycat)
+  * [Contact Us](https://github.com/ElectronicCats/faultycat/wiki/5.-FAQs#my-question-is-not-here-%EF%B8%8F)
