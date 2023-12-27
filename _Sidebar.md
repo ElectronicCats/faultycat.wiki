@@ -14,17 +14,17 @@
   * [Differences between Faulty Cat, PicoEMP and ChipSHOUTER](https://github.com/ElectronicCats/faultycat/wiki/2.-Faulty-Cat#differences-between-faulty-cat-picoemp-and-chipshouter)
   * [Schematics](https://github.com/ElectronicCats/faultycat/wiki/2.-Faulty-Cat#schematics)
 
-* [**Understanding Faulty Cat**](https://github.com/ElectronicCats/faultycat/wiki/2.-Understanding-Faulty-Cat)
-  * [Pinout](https://github.com/ElectronicCats/faultycat/wiki/2.-Understanding-Faulty-Cat#pinout)
-  * [High Voltage Isolation](https://github.com/ElectronicCats/faultycat/wiki/2.-Understanding-Faulty-Cat#high-voltage-isolation)
+* [**Understanding Faulty Cat**](https://github.com/ElectronicCats/faultycat/wiki/3.-Understanding-Faulty-Cat)
+  * [Pinout](https://github.com/ElectronicCats/faultycat/wiki/3.-Understanding-Faulty-Cat#pinout)
+  * [High Voltage Isolation](https://github.com/ElectronicCats/faultycat/wiki/3.-Understanding-Faulty-Cat#high-voltage-isolation)
 
-* [**First Steps**](https://github.com/ElectronicCats/faultycat/wiki/3.-First-Steps-with-Faulty-Cat)
-  * [Faulty Cat serial interface](https://github.com/ElectronicCats/faultycat/wiki/3.-First-Steps-with-Faulty-Cat#faulty-cat-serial-interface)
-  * [Bootloader Mode](https://github.com/ElectronicCats/faultycat/wiki/3.-First-Steps-with-Faulty-Cat#bootloader-mode)
+* [**First Steps**](https://github.com/ElectronicCats/faultycat/wiki/4.-First-Steps-with-Faulty-Cat)
+  * [Faulty Cat serial interface](https://github.com/ElectronicCats/faultycat/wiki/4.-First-Steps-with-Faulty-Cat#faulty-cat-serial-interface)
+  * [Bootloader Mode](https://github.com/ElectronicCats/faultycat/wiki/4.-First-Steps-with-Faulty-Cat#bootloader-mode)
 
-* [**Examples**](https://github.com/ElectronicCats/faultycat/wiki/4.-Example)
-  * [Test FaultyCat's functionality.](https://github.com/ElectronicCats/faultycat/wiki/4.-Example#test-faultycats-functionality)
+* [**Examples**](https://github.com/ElectronicCats/faultycat/wiki/5.-Example)
+  * [Test FaultyCat's functionality.](https://github.com/ElectronicCats/faultycat/wiki/5.-Example#test-faultycats-functionality)
 
-* [**FAQs**](https://github.com/ElectronicCats/faultycat/wiki/5.-FAQs)
-  * [How can I power FaultyCat?](https://github.com/ElectronicCats/faultycat/wiki/5.-FAQs#how-can-i-power-faultycat)
-  * [Contact Us](https://github.com/ElectronicCats/faultycat/wiki/5.-FAQs#my-question-is-not-here-%EF%B8%8F)
+* [**FAQs**](https://github.com/ElectronicCats/faultycat/wiki/6.-FAQs)
+  * [How can I power FaultyCat?](https://github.com/ElectronicCats/faultycat/wiki/6.-FAQs#how-can-i-power-faultycat)
+  * [Contact Us](https://github.com/ElectronicCats/faultycat/wiki/6.-FAQs#my-question-is-not-here-%EF%B8%8F)
