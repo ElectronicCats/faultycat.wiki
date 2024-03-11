@@ -4,9 +4,9 @@
 
 * [**Home**](https://github.com/ElectronicCats/faultycat/wiki)
 
-* [**How Faultycat works?**](https://github.com/ElectronicCats/faultycat/wiki/1.-How-Faultycat-works%3F)
-  * [What is EMFI?](https://github.com/ElectronicCats/faultycat/wiki/1.-How-Faultycat-works%3F#what-is-emfi)
-  * [How EMFI works?](https://github.com/ElectronicCats/faultycat/wiki/1.-How-Faultycat-works%3F#how-emfi-works)
+* [**How Faultycat works?**](https://github.com/ElectronicCats/faultycat/wiki/1.-How-Faultycat-works)
+  * [What is EMFI?](https://github.com/ElectronicCats/faultycat/wiki/1.-How-Faultycat-works#what-is-emfi)
+  * [How EMFI works?](https://github.com/ElectronicCats/faultycat/wiki/1.-How-Faultycat-works#how-emfi-works)
 
 * [**Faulty Cat**](https://github.com/ElectronicCats/faultycat/wiki/2.-Faulty-Cat)
   * [What is Faulty Cat?](https://github.com/ElectronicCats/faultycat/wiki/2.-Faulty-Cat#what-is-faulty-cat)
@@ -24,6 +24,9 @@
 
 * [**Examples**](https://github.com/ElectronicCats/faultycat/wiki/5.-Example)
   * [Test FaultyCat's functionality.](https://github.com/ElectronicCats/faultycat/wiki/5.-Example#test-faultycats-functionality)
+
+* [**Scripting**](https://github.com/ElectronicCats/faultycat/wiki/Scripting)
+  * [FaultyyCMD.](https://github.com/ElectronicCats/faultycat/wiki/Scripting#Create-your-own-script)
 
 * [**FAQs**](https://github.com/ElectronicCats/faultycat/wiki/6.-FAQs)
   * [How can I power FaultyCat?](https://github.com/ElectronicCats/faultycat/wiki/6.-FAQs#how-can-i-power-faultycat)

@@ -1,6 +1,5 @@
-# Create your own scripting
-Faultycat has their own firmware that works with serial commands. This configure the caraacteristics to work with.
-Ones you open a terminal you can use the commmand `help`, this show a output:
+# Create your own script
+Faultycat has its own firmware that works with serial commands. This configures the characteristics to work with. Once you open a terminal, you can use the command `help`, which shows an output:
 ```bash
 FaultyCat Commands:
 - <empty to repeat last command>
@@ -19,23 +18,22 @@ FaultyCat Commands:
 - [r]eset
 ```
 
-With the first letter showed between *[]*, we can send as command, to demosrate the functionality we create a example CLI application to automatizate injections.
+With the first letter shown between *[]*, we can send it as a command. To demonstrate the functionality, we create an example CLI application to automate injections.
 
 # FaultyCMD
-Thi script written in Python, creates a interface to communicate with the serial commands of the firmmware, this project has some files that deal with some features.
-
+This script, written in Python, creates an interface to communicate with the serial commands of the firmware. This project has some files that deal with some features.
 
 ## Modules - UART
-This files create a UART class with the handler and connection to the serial port of the board.
+These files create a UART class with the handler and connection to the serial port of the board.
 
 ## Modules - ConfigBoard
-This files contains descriptions and classes with the commands and the status of the board.
+These files contain descriptions and classes with the commands and the status of the board.
 
 ## Modules - CmdInterface
-This file handle the CLI commands to configure and star the fault injection process.
+This file handles the CLI commands to configure and start the fault injection process.
 
 ## Modules - Worker
-This files contains the logic to create the attack, in the `start_faulty_attack` function has the logic for the attack.
+These files contain the logic to create the attack. In the *start_faulty_attack* function, it has the logic for the attack.
 
 ### How start_faulty_attack works
 
