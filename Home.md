@@ -73,6 +73,10 @@ For advanced testing, two tools are available: FaultyCMD and the Serial interfac
     <td colspan="4"><b>Power</b></td>
   </tr>
   <tr>
+    <td>High Voltage</td>
+    <td colspan="3">~240V</td>
+  </tr>
+  <tr>
     <td>I/O Voltage</td>
     <td colspan="3">3.3V</td>
   </tr>
