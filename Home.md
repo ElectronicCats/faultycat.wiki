@@ -1,8 +1,4 @@
-# Welcome to the Faulty Cat wiki!
-
-Faulty Cat is a low-cost Electromagnetic Fault Injection (EMFI) tool, designed specifically for self-study and hobbiest research.
-
-Faulty Cat is a high-end Electromagnetic Fault Injection (EMFI) tool a remix of the project [ChipSHOUTER PicoEMP](https://github.com/newaetech/chipshouter-picoemp) design optimization focused in rough order on (1) safe operation, (2) high performance, (3) usability, and finally (4) cost. This results in a tool that covers many use-cases, but may be overkill (and too costly) for many.
+# FaultyCat
 
 <a href="https://github.com/ElectronicCats/faultycat/wiki">
  <p align="center">
@@ -10,10 +6,116 @@ Faulty Cat is a high-end Electromagnetic Fault Injection (EMFI) tool a remix of 
  </p>
 </a>
 
-***
-
 <p align="center">
   <a href="https://electroniccats.com/store/faulty-cat/">
     <img src="https://github.com/user-attachments/assets/f3bfdcab-50ac-4802-ac70-c5de9ebafb7c" height="104" />
   </a>
 </p>
+
+## Features
+
+The Faulty Cat is a high-end electromagnetic fault injection (EMFI) tool. EMFI is a well-known method used to alter a chip's behavior in order to compromise its security. Most of these attacks are conducted against basic microcontrollers.
+
+Its design optimization is centered on, roughly speaking, safe operation, cost, usability, and performance. Despite the emphasis on safety and affordability, it functions surprisingly well.
+
+Faulty Cat is powered by a Raspberry RP2040 MCU, running two ARM Cortex M0+ cores at 133MHz; energized, and re-programmed via USB. Out-of-the-box, the board can use 3 external AA alkaline batteries (1.5V) as a power supply and is ready for glitching by just using two buttons: ARMING (to charge energy, up to 240V) and PULSE (to discharge and execute the glitch).
+
+Moreover, glitching sequences can be customized by the end user, according to their necessities. An external trigger using the designated GPIO pins can execute the discharge instead of the PULSE button. This board is compatible with MicroPython and can run Python scripts.
+
+For advanced testing, two tools are available: FaultyCMD and the Serial interface. Both help change operation parameters such as pulse time, pulse power, and pulse count.
+
+## Technical Specs
+
+>[!IMPORTANT]
+> This board has a **HIGH VOLTAGE** section. The plastic shield is critical for safe operation. While the output itself is isolated from the input connections, you will still easily shock yourself on the exposed high-voltage capacitor and circuitry. NEVER operate the device without the shield. The microcontroller on this board runs at 3.3V, which means that you must never apply more than 3.3V to its Digital I/O pins.
+
+<table><thead>
+  <tr>
+    <th colspan="4">Board</th>
+  </tr></thead>
+<tbody>
+  <tr>
+    <td>Name</td>
+    <td colspan="3">FaultyCat</td>
+  </tr>
+  <tr>
+    <td colspan="4"><b>Microcontroller</b></td>
+  </tr>
+  <tr>
+    <td colspan="4"><a href="https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf">RP2040</td>
+  </tr>
+  <tr>
+    <td colspan="4"><b>USB connector</b></td>
+  </tr>
+  <tr>
+    <td colspan="4">USB-C</td>
+  </tr>
+  <tr>
+    <td colspan="4"><b>Pins</b></td>
+  </tr>
+  <tr>
+    <td>High Voltage LED Pin</td>
+    <td colspan="3">6</td>
+  </tr>
+  <tr>
+    <td>Status LED Pin</td>
+    <td colspan="3">7</td>
+  </tr>
+  <tr>
+    <td>Charged LED Pin</td>
+    <td colspan="3">27</td>
+  </tr>
+  <tr>
+    <td>Digital I/O Pins</td>
+    <td colspan="3">6</td>
+  </tr>
+  <tr>
+    <td colspan="4"><b>Power</b></td>
+  </tr>
+  <tr>
+    <td>I/O Voltage</td>
+    <td colspan="3">3.3V</td>
+  </tr>
+  <tr>
+    <td>Supported battery</td>
+    <td colspan="3">Alkaline, 1.5V</td>
+  </tr>
+  <tr>
+    <td>Battery connector</td>
+    <td colspan="3">J6 pin connector</td>
+  </tr>
+  <tr>
+    <td>Main Processor</td>
+    <td colspan="3">RP2040 133 MHz</td>
+  </tr>
+  <tr>
+    <td colspan="4"><b>Memory</b></td>
+  </tr>
+  <tr>
+    <td>RP2040</td>
+    <td colspan="3">264kB on-chip SRAM</td>
+  </tr>
+  <tr>
+    <td>W25Q16JV</td>
+    <td colspan="3">16M-bit Flash </td>
+  </tr>
+  <tr>
+    <td colspan="4"><b>Dimensions</b></td>
+  </tr>
+  <tr>
+    <td>Width</td>
+    <td colspan="3">51.32 mm</td>
+  </tr>
+  <tr>
+    <td>Length</td>
+    <td colspan="3">134.62 mm</td>
+  </tr>
+</tbody></table>
+
+## Downloadable resources
+
+<table><thead>
+  <tr>
+    <td><a href="https://github.com/ElectronicCats/faultycat/tree/main/Hardware">Schematics</a></td>
+  </tr></thead>
+</table>
