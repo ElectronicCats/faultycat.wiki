@@ -90,7 +90,7 @@ For advanced testing, two tools are available: FaultyCMD and the Serial interfac
   </tr>
   <tr>
     <td>Main Processor</td>
-    <td colspan="3">RP2040 dual ARM Cortex M0+, 133 MHz</td>
+    <td colspan="3">RP2040 dual-core ARM Cortex M0+, 133 MHz</td>
   </tr>
   <tr>
     <td colspan="4"><b>Memory</b></td>
