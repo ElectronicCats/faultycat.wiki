@@ -9,9 +9,10 @@
   * [What is EMFI and how it works?](https://github.com/ElectronicCats/faultycat/wiki/1.-Understanding-Faulty-Cat#what-is-emfi-and-how-it-works)
   * [Background](https://github.com/ElectronicCats/faultycat/wiki/1.-Understanding-Faulty-Cat#background)
 
-* [**First Steps**](https://github.com/ElectronicCats/faultycat/wiki/2.-First-Steps-with-Faulty-Cat)
-  * [Faulty Cat serial interface](https://github.com/ElectronicCats/faultycat/wiki/4.-First-Steps-with-Faulty-Cat#faulty-cat-serial-interface)
-  * [Bootloader Mode](https://github.com/ElectronicCats/faultycat/wiki/4.-First-Steps-with-Faulty-Cat#bootloader-mode)
+* [**Get Started**](https://github.com/ElectronicCats/faultycat/wiki/2.-Get-Started)
+  * [FaultyCMD](https://github.com/ElectronicCats/faultycat/wiki/2.-Get-Started#faultycmd)
+  * [FaultyCat serial interface](https://github.com/ElectronicCats/faultycat/wiki/2.-Get-Started#faultycat-serial-interface)
+  * [FaultyCat extra features](https://github.com/ElectronicCats/faultycat/wiki/2.-Get-Started#faultycat-extra-features)
 
 * [**Examples**](https://github.com/ElectronicCats/faultycat/wiki/3.-Example)
   * [Test FaultyCat's functionality.](https://github.com/ElectronicCats/faultycat/wiki/5.-Example#test-faultycats-functionality)
