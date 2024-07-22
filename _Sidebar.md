@@ -16,7 +16,7 @@
   * [Writing a customized script](https://github.com/ElectronicCats/faultycat/wiki/2.-Get-Started#writing-a-customized-script)
 
 * [**Examples**](https://github.com/ElectronicCats/faultycat/wiki/3.-Example)
-  * [Test FaultyCat's functionality.](https://github.com/ElectronicCats/faultycat/wiki/5.-Example#test-faultycats-functionality)
+  * [Test FaultyCat's functionality.](https://github.com/ElectronicCats/faultycat/wiki/3.-Example#test-faultycats-functionality)
 
 * [**FAQs**](https://github.com/ElectronicCats/faultycat/wiki/4.-FAQs)
   * [How can I power FaultyCat?](https://github.com/ElectronicCats/faultycat/wiki/6.-FAQs#how-can-i-power-faultycat)
