@@ -36,7 +36,7 @@ For advanced testing, two tools are available: FaultyCMD and the Serial interfac
 <tbody>
   <tr>
     <td>Name</td>
-    <td colspan="3">FaultyCat</td>
+    <td colspan="3">Faulty Cat</td>
   </tr>
   <tr>
     <td colspan="4"><b>Microcontroller</b></td>
