@@ -5,19 +5,19 @@
 * [**Home**](https://github.com/ElectronicCats/faultycat/wiki)
 
 * [**Understanding Faulty Cat**](https://github.com/ElectronicCats/faultycat/wiki/1.-Understanding-Faulty-Cat)
-  * [How FaultyCat works?](https://github.com/ElectronicCats/faultycat/wiki/1.-Understanding-Faulty-Cat#how-faultycat-works)
+  * [How Faulty Cat works?](https://github.com/ElectronicCats/faultycat/wiki/1.-Understanding-Faulty-Cat#how-faultycat-works)
   * [What is EMFI and how it works?](https://github.com/ElectronicCats/faultycat/wiki/1.-Understanding-Faulty-Cat#what-is-emfi-and-how-it-works)
   * [Background](https://github.com/ElectronicCats/faultycat/wiki/1.-Understanding-Faulty-Cat#background)
 
 * [**Get Started**](https://github.com/ElectronicCats/faultycat/wiki/2.-Get-Started)
   * [FaultyCMD](https://github.com/ElectronicCats/faultycat/wiki/2.-Get-Started#faultycmd)
-  * [FaultyCat serial interface](https://github.com/ElectronicCats/faultycat/wiki/2.-Get-Started#faultycat-serial-interface)
-  * [FaultyCat extra features](https://github.com/ElectronicCats/faultycat/wiki/2.-Get-Started#faultycat-extra-features)
+  * [Faulty Cat serial interface](https://github.com/ElectronicCats/faultycat/wiki/2.-Get-Started#faultycat-serial-interface)
+  * [Faulty Cat extra features](https://github.com/ElectronicCats/faultycat/wiki/2.-Get-Started#faultycat-extra-features)
   * [Writing a customized script](https://github.com/ElectronicCats/faultycat/wiki/2.-Get-Started#writing-a-customized-script)
 
 * [**Examples**](https://github.com/ElectronicCats/faultycat/wiki/3.-Example)
-  * [Test FaultyCat's functionality.](https://github.com/ElectronicCats/faultycat/wiki/3.-Example#test-faultycats-functionality)
+  * [Test Faulty Cat's functionality.](https://github.com/ElectronicCats/faultycat/wiki/3.-Example#test-faultycats-functionality)
 
 * [**FAQs**](https://github.com/ElectronicCats/faultycat/wiki/4.-FAQs)
-  * [How can I power FaultyCat?](https://github.com/ElectronicCats/faultycat/wiki/4.-FAQs#how-can-i-power-faultycat)
+  * [How can I power Faulty Cat?](https://github.com/ElectronicCats/faultycat/wiki/4.-FAQs#how-can-i-power-faultycat)
   * [Contact Us](https://github.com/ElectronicCats/faultycat/wiki/4.-FAQs#my-question-is-not-here-%EF%B8%8F)
