@@ -1,4 +1,4 @@
-# FaultyCat
+# Faulty Cat
 
 <a href="https://github.com/ElectronicCats/faultycat/wiki">
  <p align="center">
