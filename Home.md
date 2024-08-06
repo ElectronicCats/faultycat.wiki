@@ -92,6 +92,9 @@ For advanced testing, two tools are available: [**FaultyCMD**](https://github.co
     <td colspan="3">J6 pin connector</td>
   </tr>
   <tr>
+   <td colspan="4"><b>Clock speed</b></td>
+</tr>
+<tr>
     <td>Main Processor</td>
     <td colspan="3">RP2040 dual-core ARM Cortex M0+, 133 MHz</td>
   </tr>
