@@ -16,18 +16,21 @@
 
 The Faulty Cat is a high-end electromagnetic fault injection (EMFI) tool. EMFI is a well-known method used to alter a chip's behavior in order to compromise its security. Most of these attacks are conducted against basic microcontrollers.
 
-Its design optimization is centered on, roughly speaking, safe operation, cost, usability, and performance. Despite the emphasis on safety and affordability, it functions surprisingly well.
+Its design optimization is centered on, roughly speaking: safe operation, cost, usability, and performance. Despite the emphasis on safety and affordability, it functions surprisingly well.
 
-Faulty Cat is powered by a Raspberry RP2040 MCU, running two ARM Cortex M0+ cores at 133MHz; energized, and re-programmed via USB. Out-of-the-box, the board can use 3 external AA alkaline batteries (1.5V) as a power supply and is ready for glitching by just using two buttons: ARMING (to charge energy, up to 240V) and PULSE (to discharge and execute the glitch).
+Faulty Cat is powered by a Raspberry RP2040 MCU, running two ARM Cortex M0+ cores at 133MHz; energized, and re-programmed via USB. Out-of-the-box, the board can use 3 external AA alkaline batteries (1.5V) as a power supply and is ready for glitching by just using two buttons: **ARMING** (to charge energy, up to 240V) and **PULSE** (to discharge and execute the glitch).
 
 Moreover, glitching sequences can be customized by the end user, according to their necessities. An external trigger using the designated GPIO pins can execute the discharge instead of the PULSE button. This board is compatible with MicroPython and can run Python scripts.
 
-For advanced testing, two tools are available: FaultyCMD and the Serial interface. Both help change operation parameters such as pulse time, pulse power, and pulse count.
+For advanced testing, two tools are available: [**FaultyCMD**](https://github.com/ElectronicCats/faultycat/tree/main/tools/faultycmd) and the Serial interface. Both help change operation parameters such as: pulse time, pulse power, and pulse count.
 
 ## Technical Specs
 
+>[!WARNING]
+> This board has a **HIGH VOLTAGE** section. The plastic shield is critical for safe operation. While the output itself is isolated from the input connections, you will still easily shock yourself on the exposed high-voltage capacitor and circuitry. **NEVER** operate the device without the shield. 
+
 >[!IMPORTANT]
-> This board has a **HIGH VOLTAGE** section. The plastic shield is critical for safe operation. While the output itself is isolated from the input connections, you will still easily shock yourself on the exposed high-voltage capacitor and circuitry. NEVER operate the device without the shield. The microcontroller on this board runs at 3.3V, which means that you must never apply more than 3.3V to its Digital I/O pins.
+>The microcontroller on this board runs at 3.3V, which means that you must never apply more than 3.3V to its Digital I/O pins.
 
 <table><thead>
   <tr>
