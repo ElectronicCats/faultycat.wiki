@@ -6,7 +6,6 @@
   * [Features](https://github.com/ElectronicCats/faultycat/wiki#features)
   * [Technical Specs](https://github.com/ElectronicCats/faultycat/wiki#technical-specs)
 
-***
 
 # [**Understanding Faulty Cat**](https://github.com/ElectronicCats/faultycat/wiki/1.-Understanding-Faulty-Cat)
   * [Pinout](https://github.com/ElectronicCats/faultycat/wiki/1.-Understanding-Faulty-Cat#pinout)
@@ -15,7 +14,6 @@
     * [Effects of Glitching](https://github.com/ElectronicCats/faultycat/wiki/1.-Understanding-Faulty-Cat#effects-of-glitching)
   * [Background](https://github.com/ElectronicCats/faultycat/wiki/1.-Understanding-Faulty-Cat#background)
 
-***
 
 # [**Get Started**](https://github.com/ElectronicCats/faultycat/wiki/2.-Get-Started)
   * [FaultyCMD](https://github.com/ElectronicCats/faultycat/wiki/2.-Get-Started#faultycmd)
@@ -23,12 +21,10 @@
   * [Faulty Cat extra features](https://github.com/ElectronicCats/faultycat/wiki/2.-Get-Started#faultycat-extra-features)
   * [Writing a customized script](https://github.com/ElectronicCats/faultycat/wiki/2.-Get-Started#writing-a-customized-script)
 
-***
 
 # [**Examples**](https://github.com/ElectronicCats/faultycat/wiki/3.-Example)
   * [Test Faulty Cat's functionality.](https://github.com/ElectronicCats/faultycat/wiki/3.-Example#test-faultycats-functionality)
 
-***
 
 # [**FAQs**](https://github.com/ElectronicCats/faultycat/wiki/4.-FAQs)
   * [How can I power Faulty Cat?](https://github.com/ElectronicCats/faultycat/wiki/4.-FAQs#how-can-i-power-faultycat)
