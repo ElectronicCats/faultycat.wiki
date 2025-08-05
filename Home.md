@@ -2,7 +2,7 @@
 
 <a href="https://github.com/ElectronicCats/faultycat/wiki">
  <p align="center">
-  <img src="https://github.com/ElectronicCats/faultycat/assets/40640735/bd1966a8-1dd1-4355-b788-5885f66f081d" height="600" />
+  <img src="https://github.com/user-attachments/assets/0e40d613-7511-4a03-92f8-6cccb111c10d" height="600" />
  </p>
 </a>
 
@@ -58,19 +58,35 @@ For advanced testing, two tools are available: [**FaultyCMD**](https://github.co
   </tr>
   <tr>
     <td>High Voltage LED Pin</td>
-    <td colspan="3">6</td>
+    <td colspan="3">9</td>
   </tr>
   <tr>
     <td>Status LED Pin</td>
-    <td colspan="3">7</td>
+    <td colspan="3">10</td>
   </tr>
   <tr>
     <td>Charged LED Pin</td>
     <td colspan="3">27</td>
   </tr>
   <tr>
-    <td>Digital I/O Pins</td>
-    <td colspan="3">6</td>
+    <td>JTAG/SWD pins</td>
+    <td colspan="3">8 (GP0 - GP7)</td>
+  </tr>
+  <tr>
+    <td>Trigger Input</td>
+    <td colspan="3">2 pins, same channel</td>
+  </tr>
+  <tr>
+    <td>Trigger Voltage Reference</td>
+    <td colspan="3">2 pins, same channel</td>
+  </tr>
+  <tr>
+    <td>Voltage Glitch Output</td>
+    <td colspan="3">2 pins, same channel</td>
+  </tr>
+  <tr>
+    <td>Analog Input</td>
+    <td colspan="3">2 pins, same channel</td>
   </tr>
   <tr>
     <td colspan="4"><b>Power</b></td>
