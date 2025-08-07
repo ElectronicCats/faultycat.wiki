@@ -24,6 +24,13 @@ Moreover, glitching sequences can be customized by the end user, according to th
 
 For advanced testing, two tools are available: [**FaultyCMD**](https://github.com/ElectronicCats/faultycat/tree/main/tools/faultycmd) and the Serial interface. Both help change operation parameters such as: pulse time, pulse power, and pulse count.
 
+### 🎯 Features exclusive for FaultyCat V2.1
+
+- Voltage glitching.
+- Trigger using dedicated pins, available in the new pinout.
+- Trigger voltage reference, for more accurate response every time a voltage glitch is attempted to be sent.
+- Analog input to monitor the target device’s status during the glitching process.
+
 ## Technical Specs
 
 >[!WARNING]
