@@ -30,6 +30,7 @@ For advanced testing, two tools are available: [**FaultyCMD**](https://github.co
 - Trigger using dedicated pins, available in the new pinout.
 - Trigger voltage reference, for more accurate response every time a voltage glitch is attempted to be sent.
 - Analog input to monitor the target device’s status during the glitching process.
+- JTAG/SWD Scanner.
 
 ## Technical Specs
 
