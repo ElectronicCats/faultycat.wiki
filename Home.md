@@ -109,7 +109,7 @@ For advanced testing, two tools are available: [**FaultyCMD**](https://github.co
   </tr>
   <tr>
     <td>Supported battery</td>
-    <td colspan="3">Alkaline, 1.5V</td>
+    <td colspan="3">Alkaline, 1.5V, 3 pieces</td>
   </tr>
   <tr>
     <td>Battery connector</td>
