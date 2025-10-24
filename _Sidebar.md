@@ -18,7 +18,7 @@
 # [**Get Started**](https://github.com/ElectronicCats/faultycat/wiki/2.-Get-Started)
   * [FaultyCMD](https://github.com/ElectronicCats/faultycat/wiki/2.-Get-Started#faultycmd)
   * [Faulty Cat serial interface](https://github.com/ElectronicCats/faultycat/wiki/2.-Get-Started#faulty-cat-serial-interface)
-  * [Faulty Cat extra features](https://github.com/ElectronicCats/faultycat/wiki/2.-Get-Started#faultycat-extra-features)
+  * [Faulty Cat extra features](https://github.com/ElectronicCats/faultycat/wiki/2.-Get-Started#faulty-cat-extra-features)
   * [Writing a customized script](https://github.com/ElectronicCats/faultycat/wiki/2.-Get-Started#writing-a-customized-script)
 
 
