@@ -24,6 +24,9 @@
 
 # [**Examples**](https://github.com/ElectronicCats/faultycat/wiki/3.-Example)
   * [Test Faulty Cat's functionality.](https://github.com/ElectronicCats/faultycat/wiki/3.-Example#test-faultycats-functionality)
+    * [EMFI](https://github.com/ElectronicCats/faultycat/wiki/3.-Example#emfi)
+    * [Voltage Glitching](https://github.com/ElectronicCats/faultycat/wiki/3.-Example#voltage-glitching)
+    * [JTAG/SWD Scanner](https://github.com/ElectronicCats/faultycat/wiki/3.-Example#jtagswd-scanner)
 
 
 # [**FAQs**](https://github.com/ElectronicCats/faultycat/wiki/4.-FAQs)
