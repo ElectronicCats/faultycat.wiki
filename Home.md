@@ -19,11 +19,15 @@ The Faulty Cat is a high-end electromagnetic fault injection (EMFI) tool. EMFI i
 
 Its design optimization is centered on, roughly speaking: safe operation, cost, usability, and performance. Despite the emphasis on safety and affordability, it functions surprisingly well.
 
-Faulty Cat is powered by a Raspberry RP2040 MCU, running two ARM Cortex M0+ cores at 133MHz; energized, and re-programmed via USB. Out-of-the-box, the board can use 3 external AA alkaline batteries (1.5V) as a power supply and is ready for glitching by just using two buttons: **ARMING** (to charge energy, up to 240V) and **PULSE** (to discharge and execute the glitch).
+Faulty Cat is powered by a Raspberry RP2040 MCU, running two ARM Cortex M0+ cores at 133MHz; energized, and re-programmed via USB. Out of the box, the board can use 3 external AA alkaline batteries (1.5V) as a power supply and is ready for glitching by just using two buttons: **ARMING** (to charge energy, up to 240V) and **PULSE** (to discharge and execute the glitch).
 
-Moreover, glitching sequences can be customized by the end user, according to their necessities. An external trigger using the designated GPIO pins can execute the discharge instead of the PULSE button. This board is compatible with MicroPython and can run Python scripts.
+Moreover, glitching sequences can be customized by the end user according to their needs. An external trigger using the designated GPIO pins can execute the discharge instead of the PULSE button. This board is compatible with MicroPython and can run Python scripts.
 
-For advanced testing, two tools are available: [**FaultyCMD**](https://github.com/ElectronicCats/faultycat/tree/main/tools/faultycmd) and the Serial interface. Both help change operation parameters such as: pulse time, pulse power, and pulse count.
+For advanced testing, two tools are available: [**FaultyCMD**](https://github.com/ElectronicCats/faultycat/tree/main/tools/faultycmd) and the Serial interface. Both help change operation parameters such as pulse time, pulse power, and pulse count.
+
+>[!Warning]
+> _**Electronic Cats holds no responsibility for any unauthorized use of the tool or any resulting damages.**_
+_**You are in charge of developing it and making sure it complies with any necessary safety standards or certifications. We assume no responsibility for what happens after that. Please only use Faulty Cat if you are creating and managing it yourself, and you completely understand all the hazards. It is not intended for use in settings like work or school, where equipment is required to adhere to safety regulations.**_
 
 ### 🎯 Features exclusive of Faulty Cat V2.1
 
