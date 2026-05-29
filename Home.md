@@ -39,7 +39,7 @@ _**You are in charge of developing it and making sure it complies with any neces
 
 ## Technical Specs
 
->[!WARNING]
+>[!Caution]
 > This board has a **HIGH VOLTAGE** section. The plastic shield is critical for safe operation. While the output itself is isolated from the input connections, you will still easily shock yourself on the exposed high-voltage capacitor and circuitry. **NEVER** operate the device without the shield. 
 
 >[!IMPORTANT]
