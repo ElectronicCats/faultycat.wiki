@@ -1,12 +1,9 @@
 # Faulty Cat
 
-
-
-
 <a href="https://github.com/ElectronicCats/faultycat/wiki">
  <p align="center">
-  <img width=75% src="https://github.com/user-attachments/assets/027a2034-6195-478a-a693-c20ff7a99a9b" />
-  <img width=75% src="https://github.com/user-attachments/assets/e65f7628-68a2-4953-bfd7-85314cc7bad0" /> 
+  <img width=55% src="https://github.com/user-attachments/assets/027a2034-6195-478a-a693-c20ff7a99a9b" />
+  <img width=55% src="https://github.com/user-attachments/assets/e65f7628-68a2-4953-bfd7-85314cc7bad0" /> 
  </p>
 </a>
 
