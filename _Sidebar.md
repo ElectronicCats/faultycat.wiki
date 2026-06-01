@@ -18,6 +18,7 @@
     * [What is EMFI and how does it work?](https://github.com/ElectronicCats/faultycat/wiki/1.-Understanding-Faulty-Cat#what-is-emfi-and-how-does-it-work)
   * [**Background**](https://github.com/ElectronicCats/faultycat/wiki/1.-Understanding-Faulty-Cat#background)
 
+***
 
 # [**Get Started**](https://github.com/ElectronicCats/faultycat/wiki/2.-Get-Started)
   * [FaultyCMD](https://github.com/ElectronicCats/faultycat/wiki/2.-Get-Started#faultycmd)
