@@ -2,17 +2,21 @@
 	<img src="https://github.com/ElectronicCats/CayenneLPP/assets/107638696/7b9770c8-291a-43e6-b48e-32f049da0ec4" width=80%>
 </p>
 
+***
+
 # [**Faulty Cat**](https://github.com/ElectronicCats/faultycat/wiki)
   * [Features](https://github.com/ElectronicCats/faultycat/wiki#features)
   * [Technical Specs](https://github.com/ElectronicCats/faultycat/wiki#technical-specs)
 
+***
 
 # [**Understanding Faulty Cat**](https://github.com/ElectronicCats/faultycat/wiki/1.-Understanding-Faulty-Cat)
-  * [Pinout](https://github.com/ElectronicCats/faultycat/wiki/1.-Understanding-Faulty-Cat#pinout)
-  * [Bootloader mode](https://github.com/ElectronicCats/faultycat/wiki/1.-Understanding-Faulty-Cat#bootloader-mode)
-  * [What is EMFI and how it works?](https://github.com/ElectronicCats/faultycat/wiki/1.-Understanding-Faulty-Cat#what-is-emfi-and-how-it-works)
-    * [Effects of Glitching](https://github.com/ElectronicCats/faultycat/wiki/1.-Understanding-Faulty-Cat#effects-of-glitching)
-  * [Background](https://github.com/ElectronicCats/faultycat/wiki/1.-Understanding-Faulty-Cat#background)
+  * [**FaultyCat Overview**](https://github.com/ElectronicCats/faultycat/wiki/1.-Understanding-Faulty-Cat#faulty-cat-overview)
+    * [Turning ON FaultyCat](https://github.com/ElectronicCats/faultycat/wiki/1.-Understanding-Faulty-Cat#turning-on-faultycat)
+  * [**FaultyCat and its different modules**](https://github.com/ElectronicCats/faultycat/wiki/1.-Understanding-Faulty-Cat#faultycat-and-its-different-modules)
+    * [What is Voltage Glitching and how it works?g](https://github.com/ElectronicCats/faultycat/wiki/1.-Understanding-Faulty-Cat#what-is-voltage-glitching-and-how-it-works)
+    * [What is EMFI and how does it work?](https://github.com/ElectronicCats/faultycat/wiki/1.-Understanding-Faulty-Cat#what-is-emfi-and-how-does-it-work)
+  * [**Background**](https://github.com/ElectronicCats/faultycat/wiki/1.-Understanding-Faulty-Cat#background)
 
 
 # [**Get Started**](https://github.com/ElectronicCats/faultycat/wiki/2.-Get-Started)
