@@ -5,8 +5,8 @@
 ***
 
 # [**Faulty Cat**](https://github.com/ElectronicCats/faultycat/wiki)
-  * [Features](https://github.com/ElectronicCats/faultycat/wiki#features)
-  * [Technical Specs](https://github.com/ElectronicCats/faultycat/wiki#technical-specs)
+  * [**Features**](https://github.com/ElectronicCats/faultycat/wiki#features)
+  * [**Technical Specs**](https://github.com/ElectronicCats/faultycat/wiki#technical-specs)
 
 ***
 
@@ -25,7 +25,12 @@
 
 ***
 
-# [**FaultyCatCMD and TUI**](https://github.com/ElectronicCats/faultycat/wiki/3.-FaultyCatCMD-and-TUI)
+# **FaultyCatCMD**
+  * [**What is FaultyCatCMD?**](https://github.com/ElectronicCats/faultycat/wiki/3.-FaultyCatCMD#what-is-faultycatcmd)
+  * [**What does FaultyCatCMD contain?**](https://github.com/ElectronicCats/faultycat/wiki/3.-FaultyCatCMD#what-does-faultycatcmd-contain)
+  * [**FaultyCatCMD Installation**](https://github.com/ElectronicCats/faultycat/wiki/4.-FaultyCatCMD-Installation)
+    * [Windows](https://github.com/ElectronicCats/faultycat/wiki/4.-FaultyCatCMD-Installation#windows)
+    * [Linux/macOS/Windows-with-Python](https://github.com/ElectronicCats/faultycat/wiki/4.-FaultyCatCMD-Installation#linux--macos--windows-with-python)
 
 ***
 
