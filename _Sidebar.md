@@ -42,8 +42,8 @@
 
 ***
 
-# [**FAQs**](https://github.com/ElectronicCats/faultycat/wiki/4.-FAQs)
-  * [How can I power Faulty Cat?](https://github.com/ElectronicCats/faultycat/wiki/4.-FAQs#how-can-i-power-faultycat)
-  * [Contact Us](https://github.com/ElectronicCats/faultycat/wiki/4.-FAQs#my-question-is-not-here-%EF%B8%8F)
+# [**FAQs**](https://github.com/ElectronicCats/faultycat/wiki/FAQs)
+  * [How can I power Faulty Cat?](https://github.com/ElectronicCats/faultycat/wiki/FAQs#how-can-i-power-faultycat)
+  * [Contact Us](https://github.com/ElectronicCats/faultycat/wiki/FAQs#my-question-is-not-here-%EF%B8%8F)
 
 ***
