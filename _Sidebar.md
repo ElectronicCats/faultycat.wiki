@@ -26,11 +26,11 @@
 ***
 
 # **FaultyCatCMD**
-  * [**What is FaultyCatCMD?**](https://github.com/ElectronicCats/faultycat/wiki/3.-FaultyCatCMD#what-is-faultycatcmd)
-  * [**What does FaultyCatCMD contain?**](https://github.com/ElectronicCats/faultycat/wiki/3.-FaultyCatCMD#what-does-faultycatcmd-contain)
-  * [**FaultyCatCMD Installation**](https://github.com/ElectronicCats/faultycat/wiki/4.-FaultyCatCMD-Installation)
-    * [Windows](https://github.com/ElectronicCats/faultycat/wiki/4.-FaultyCatCMD-Installation#windows)
-    * [Linux/macOS/Windows-with-Python](https://github.com/ElectronicCats/faultycat/wiki/4.-FaultyCatCMD-Installation#linux--macos--windows-with-python)
+  * [**What is FaultyCMD?**](https://github.com/ElectronicCats/faultycat/wiki/3.-FaultyCMD#what-is-faultycatcmd)
+  * [**What does FaultyCMD contain?**](https://github.com/ElectronicCats/faultycat/wiki/3.-FaultyCMD#what-does-faultycatcmd-contain)
+  * [**FaultyCatCMD Installation**](https://github.com/ElectronicCats/faultycat/wiki/4.-FaultyCMD-Installation)
+    * [Windows](https://github.com/ElectronicCats/faultycat/wiki/4.-FaultyCMD-Installation#windows)
+    * [Linux/macOS/Windows-with-Python](https://github.com/ElectronicCats/faultycat/wiki/4.-FaultyCMD-Installation#linux--macos--windows-with-python)
 
 ***
 
