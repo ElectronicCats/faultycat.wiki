@@ -25,7 +25,7 @@
 
 ***
 
-# **FaultyCatCMD**
+# **FaultyCMD**
   * [**What is FaultyCMD?**](https://github.com/ElectronicCats/faultycat/wiki/3.-FaultyCMD#what-is-faultycatcmd)
   * [**What does FaultyCMD contain?**](https://github.com/ElectronicCats/faultycat/wiki/3.-FaultyCMD#what-does-faultycmd-contain)
   * [**FaultyCatCMD Installation**](https://github.com/ElectronicCats/faultycat/wiki/4.-FaultyCMD-Installation)
