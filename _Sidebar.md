@@ -47,3 +47,5 @@
   * [Contact Us](https://github.com/ElectronicCats/faultycat/wiki/FAQs#my-question-is-not-here-%EF%B8%8F)
 
 ***
+
+# [**Legacy**](https://github.com/ElectronicCats/faultycat/wiki/Legacy)
