@@ -28,7 +28,7 @@
 # **FaultyCMD**
   * [**What is FaultyCMD?**](https://github.com/ElectronicCats/faultycat/wiki/3.-FaultyCMD#what-is-faultycmd)
   * [**What does FaultyCMD contain?**](https://github.com/ElectronicCats/faultycat/wiki/3.-FaultyCMD#what-does-faultycmd-contain)
-  * [**FaultyCatCMD Installation**](https://github.com/ElectronicCats/faultycat/wiki/4.-FaultyCMD-Installation)
+  * [**FaultyCMD Installation**](https://github.com/ElectronicCats/faultycat/wiki/4.-FaultyCMD-Installation)
     * [Windows](https://github.com/ElectronicCats/faultycat/wiki/4.-FaultyCMD-Installation#windows)
     * [macOS](https://github.com/ElectronicCats/faultycat/wiki/4.-FaultyCMD-Installation#macos)
     * [Linux](https://github.com/ElectronicCats/faultycat/wiki/4.-FaultyCMD-Installation#linux)
@@ -36,10 +36,13 @@
   * [**First time running FaultyCMD**](https://github.com/ElectronicCats/faultycat/wiki/5.-First-time-running-FaultyCMD)
     * [Usage](https://github.com/ElectronicCats/faultycat/wiki/5.-First-time-running-FaultyCMD#usage)
       * [Checking the connected devices](https://github.com/ElectronicCats/faultycat/wiki/5.-First-time-running-FaultyCMD#checking-the-connected-devices)
-      * [Campaign](https://github.com/ElectronicCats/faultycat/wiki/5.-First-time-running-FaultyCMD#campaign)
-      * [Crowbar](https://github.com/ElectronicCats/faultycat/wiki/5.-First-time-running-FaultyCMD#crowbar)
+      * [Update Firmware](https://github.com/ElectronicCats/faultycat/wiki/5.-First-time-running-FaultyCMD#update-firmware)
+      * [Campaign (Automated Parameter Sweeps)](https://github.com/ElectronicCats/faultycat/wiki/5.-First-time-running-FaultyCMD#campaign)
+      * [Crowbar (Voltage Glitch)](https://github.com/ElectronicCats/faultycat/wiki/5.-First-time-running-FaultyCMD#crowbar)
       * [EMFI](https://github.com/ElectronicCats/faultycat/wiki/5.-First-time-running-FaultyCMD#emfi)
-      * [Scanner](https://github.com/ElectronicCats/faultycat/wiki/5.-First-time-running-FaultyCMD#scanner)
+      * [I2C Tools](https://github.com/ElectronicCats/faultycat/wiki/5.-First-time-running-FaultyCMD#i2c-tools)
+      * [Logic Analyzer](https://github.com/ElectronicCats/faultycat/wiki/5.-First-time-running-FaultyCMD#logic-analyzer-protocol-agnostic)
+      * [Scanner (SWD Pin Discovery)](https://github.com/ElectronicCats/faultycat/wiki/5.-First-time-running-FaultyCMD#scanner-swd-pin-discovery)
       * [TUI](https://github.com/ElectronicCats/faultycat/wiki/5.-First-time-running-FaultyCMD#tui)
 
 ***
