@@ -37,7 +37,7 @@
     * [Usage](https://github.com/ElectronicCats/faultycat/wiki/5.-First-time-running-FaultyCMD#usage)
       * [Checking the connected devices](https://github.com/ElectronicCats/faultycat/wiki/5.-First-time-running-FaultyCMD#checking-the-connected-devices)
       * [Update Firmware](https://github.com/ElectronicCats/faultycat/wiki/5.-First-time-running-FaultyCMD#update-firmware)
-      * [Campaign (Automated Parameter Sweeps)](https://github.com/ElectronicCats/faultycat/wiki/5.-First-time-running-FaultyCMD#scanner-swd-pin-discovery)
+      * [Campaign (Automated Parameter Sweeps)](https://github.com/ElectronicCats/faultycat/wiki/5.-First-time-running-FaultyCMD#campaign-automated-parameter-sweeps)
       * [Crowbar (Voltage Glitch)](https://github.com/ElectronicCats/faultycat/wiki/5.-First-time-running-FaultyCMD#crowbar-voltage-glitch)
       * [EMFI](https://github.com/ElectronicCats/faultycat/wiki/5.-First-time-running-FaultyCMD#emfi)
       * [I2C Tools](https://github.com/ElectronicCats/faultycat/wiki/5.-First-time-running-FaultyCMD#i2c-tools)
