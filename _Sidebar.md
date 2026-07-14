@@ -27,13 +27,11 @@
 
 # **FaultyCMD**
   * [**What is FaultyCMD?**](https://github.com/ElectronicCats/faultycat/wiki/3.-FaultyCMD#what-is-faultycmd)
-  * [**What does FaultyCMD contain?**](https://github.com/ElectronicCats/faultycat/wiki/3.-FaultyCMD#what-does-faultycmd-contain)
   * [**FaultyCMD Installation**](https://github.com/ElectronicCats/faultycat/wiki/4.-FaultyCMD-Installation)
     * [Windows](https://github.com/ElectronicCats/faultycat/wiki/4.-FaultyCMD-Installation#windows)
     * [macOS](https://github.com/ElectronicCats/faultycat/wiki/4.-FaultyCMD-Installation#macos)
     * [Linux](https://github.com/ElectronicCats/faultycat/wiki/4.-FaultyCMD-Installation#linux)
     * [PulseView AppImage setup (Linux only)](https://github.com/ElectronicCats/faultycat/wiki/4.-FaultyCMD-Installation#pulseview-appimage-setup-linux-only)
-  * [**Uninstallation instructions**](https://github.com/ElectronicCats/faultycat/wiki/4.-FaultyCMD-Installation#uninstallation-instructions)
   * [**FaultyCMD Usage**](https://github.com/ElectronicCats/faultycat/wiki/5.-FaultyCMD-Usage)
       * [Checking the connected devices](https://github.com/ElectronicCats/faultycat/wiki/5.-FaultyCMD-Usage#checking-the-connected-devices)
       * [Update Firmware](https://github.com/ElectronicCats/faultycat/wiki/5.-FaultyCMD-Usage#update-firmware)
