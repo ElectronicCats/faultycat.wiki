@@ -34,8 +34,7 @@
     * [Linux](https://github.com/ElectronicCats/faultycat/wiki/4.-FaultyCMD-Installation#linux)
     * [PulseView AppImage setup (Linux only)](https://github.com/ElectronicCats/faultycat/wiki/4.-FaultyCMD-Installation#pulseview-appimage-setup-linux-only)
   * [**Uninstallation instructions**](https://github.com/ElectronicCats/faultycat/wiki/4.-FaultyCMD-Installation#uninstallation-instructions)
-  * [**First time running FaultyCMD**](https://github.com/ElectronicCats/faultycat/wiki/5.-FaultyCMD-Usage)
-    * [Usage](https://github.com/ElectronicCats/faultycat/wiki/5.-FaultyCMD-Usage#usage)
+  * [**FaultyCMD Usage**](https://github.com/ElectronicCats/faultycat/wiki/5.-FaultyCMD-Usage)
       * [Checking the connected devices](https://github.com/ElectronicCats/faultycat/wiki/5.-FaultyCMD-Usage#checking-the-connected-devices)
       * [Update Firmware](https://github.com/ElectronicCats/faultycat/wiki/5.-FaultyCMD-Usage#update-firmware)
       * [Campaign (Automated Parameter Sweeps)](https://github.com/ElectronicCats/faultycat/wiki/5.-FaultyCMD-Usage#campaign-automated-parameter-sweeps)
@@ -43,6 +42,7 @@
       * [EMFI](https://github.com/ElectronicCats/faultycat/wiki/5.-FaultyCMD-Usage#emfi)
       * [I2C Tools](https://github.com/ElectronicCats/faultycat/wiki/5.-FaultyCMD-Usage#i2c-tools)
       * [Logic Analyzer](https://github.com/ElectronicCats/faultycat/wiki/5.-FaultyCMD-Usage#logic-analyzer-protocol-agnostic)
+        * [**PulseView use**](https://github.com/ElectronicCats/faultycat/wiki/5.-FaultyCMD-Usage#pulseview-use)
       * [Scanner (SWD Pin Discovery)](https://github.com/ElectronicCats/faultycat/wiki/5.-FaultyCMD-Usage#scanner-swd-pin-discovery)
       * [TUI](https://github.com/ElectronicCats/faultycat/wiki/5.-FaultyCMD-Usage#tui)
 
