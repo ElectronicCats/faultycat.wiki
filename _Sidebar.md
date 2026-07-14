@@ -32,6 +32,7 @@
     * [Windows](https://github.com/ElectronicCats/faultycat/wiki/4.-FaultyCMD-Installation#windows)
     * [macOS](https://github.com/ElectronicCats/faultycat/wiki/4.-FaultyCMD-Installation#macos)
     * [Linux](https://github.com/ElectronicCats/faultycat/wiki/4.-FaultyCMD-Installation#linux)
+    * [PulseView AppImage setup (Linux only)](https://github.com/ElectronicCats/faultycat/wiki/4.-FaultyCMD-Installation#pulseview-appimage-setup-linux-only)
   * [**Uninstallation instructions**](https://github.com/ElectronicCats/faultycat/wiki/4.-FaultyCMD-Installation#uninstallation-instructions)
   * [**First time running FaultyCMD**](https://github.com/ElectronicCats/faultycat/wiki/5.-First-time-running-FaultyCMD)
     * [Usage](https://github.com/ElectronicCats/faultycat/wiki/5.-First-time-running-FaultyCMD#usage)
